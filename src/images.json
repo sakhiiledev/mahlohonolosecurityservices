@@ -1,15 +1,4 @@
 {
- "alarm-keypad": {
-  "width": 1920,
-  "height": 1277,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
-  ]
- },
  "alarm-siren": {
   "width": 1920,
   "height": 1280,
@@ -86,17 +75,6 @@
    1600
   ]
  },
- "city-dusk": {
-  "width": 1920,
-  "height": 1275,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
-  ]
- },
  "client-iphc": {
   "width": 480,
   "height": 214,
@@ -163,42 +141,9 @@
    1333
   ]
  },
- "estate-home-night": {
-  "width": 1920,
-  "height": 1280,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
-  ]
- },
- "event-indoor": {
-  "width": 1920,
-  "height": 1440,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
-  ]
- },
  "event-steward": {
   "width": 1920,
   "height": 1280,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
-  ]
- },
- "fingerprint-reader": {
-  "width": 1920,
-  "height": 1282,
   "widths": [
    240,
    480,
@@ -249,17 +194,6 @@
    800,
    1200,
    1333
-  ]
- },
- "home-driveway-night": {
-  "width": 1920,
-  "height": 1280,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
   ]
  },
  "logo": {
@@ -361,28 +295,6 @@
    480,
    800,
    1060
-  ]
- },
- "patrol-dog": {
-  "width": 1920,
-  "height": 1080,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
-  ]
- },
- "vault-doors": {
-  "width": 1920,
-  "height": 1280,
-  "widths": [
-   240,
-   480,
-   800,
-   1200,
-   1600
   ]
  },
  "warehouse-racking": {
