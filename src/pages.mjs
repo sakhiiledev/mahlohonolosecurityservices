@@ -79,7 +79,7 @@ const home = {
     .join('')}</ul></div></section>
 
 <section class="sectors" id="industries"><div class="wrap"><div class="sectors-photo">${pic('warehouse-racking', 'Warehouse with high racking', '(min-width: 960px) 420px, 100vw')}</div>
-<div><h2>Who we protect</h2><p class="lead">Each place has its own risks. This is where most clients start.</p>
+<div><h2>Who we protect</h2><p class="lead">Each place has its own risks. These are good starting points.</p>
 <ul>${sectors.map(([n, d, u]) => `<li><h3>${n}</h3><p>${d}</p><a href="/services/${u}" aria-label="${bySlug[u].name} for ${n.toLowerCase()}">${bySlug[u].name}${icon('arrow-right')}</a></li>`).join('')}</ul></div></div></section>
 
 <section class="why" id="why"><div class="wrap"><p class="statement" data-words>Your people, your property and your assets, in the care of officers who are screened, trained and supervised.</p>
