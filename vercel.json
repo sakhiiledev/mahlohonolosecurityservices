@@ -86,6 +86,16 @@
       "source": "/dog-unit.html",
       "destination": "/services/dog-unit",
       "permanent": true
+    },
+    {
+      "source": "/cleaning",
+      "destination": "/services/cleaning",
+      "permanent": true
+    },
+    {
+      "source": "/cleaning.html",
+      "destination": "/services/cleaning",
+      "permanent": true
     }
   ],
   "headers": [
