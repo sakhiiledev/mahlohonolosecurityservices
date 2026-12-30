@@ -8,6 +8,17 @@
   "trailingSlash": false,
   "redirects": [
     {
+      "source": "/:path*",
+      "has": [
+        {
+          "type": "host",
+          "value": "mahlohonolosecurityservices.vercel.app"
+        }
+      ],
+      "destination": "https://mahlohonolosecurityservices.co.za/:path*",
+      "permanent": true
+    },
+    {
       "source": "/guarding",
       "destination": "/services/security-guarding",
       "permanent": true
