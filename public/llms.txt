@@ -12,19 +12,19 @@
 
 ## Services
 
-- [Security guarding](https://mahlohonolosecurityservices.vercel.app/services/security-guarding): Armed and unarmed security guards for offices, shops, factories, schools and building sites in Pretoria, Mokopane and Polokwane. Ask for a written quote.
-- [Armed response and patrols](https://mahlohonolosecurityservices.vercel.app/services/armed-response): Armed reaction officers, mobile patrols, vehicle escorts and key holding, 24 hours a day, in Pretoria, Mokopane and Polokwane.
-- [CCTV and remote monitoring](https://mahlohonolosecurityservices.vercel.app/services/cctv-monitoring): Remote CCTV and access control monitoring from a staffed control room, with lone worker protection and asset tracking, in Gauteng and Limpopo.
-- [Alarms and fire testing](https://mahlohonolosecurityservices.vercel.app/services/alarm-systems): Intruder alarms, fire alarm testing, 24 hour alarm response and key holding in Pretoria, Mokopane and Polokwane.
-- [Access control](https://mahlohonolosecurityservices.vercel.app/services/access-control): Gate and reception officers, visitor and vehicle checks, and card and keypad entry for sites in Pretoria, Mokopane and Polokwane.
-- [Event security](https://mahlohonolosecurityservices.vercel.app/services/event-security): Crowd management and entrance control for concerts, sport, conferences and exhibitions in Gauteng and Limpopo, from planning to the last guest.
-- [VIP and close protection](https://mahlohonolosecurityservices.vercel.app/services/close-protection): Trained close protection officers for you, your family or your guests, at one location or while travelling in South Africa or abroad.
-- [Dog unit](https://mahlohonolosecurityservices.vercel.app/services/dog-unit): Trained dogs and handlers for patrols and searches on large and remote sites in Gauteng and Limpopo.
-- [Commercial cleaning](https://mahlohonolosecurityservices.vercel.app/services/cleaning): Commercial cleaning for offices, shops and after events in Pretoria, Mokopane and Polokwane. Ask for a written quote.
+- [Security guarding](https://mahlohonolosecurityservices.co.za/services/security-guarding): Armed and unarmed security guards for offices, shops, factories, schools and building sites in Pretoria, Mokopane and Polokwane. Ask for a written quote.
+- [Armed response and patrols](https://mahlohonolosecurityservices.co.za/services/armed-response): Armed reaction officers, mobile patrols, vehicle escorts and key holding, 24 hours a day, in Pretoria, Mokopane and Polokwane.
+- [CCTV and remote monitoring](https://mahlohonolosecurityservices.co.za/services/cctv-monitoring): Remote CCTV and access control monitoring from a staffed control room, with lone worker protection and asset tracking, in Gauteng and Limpopo.
+- [Alarms and fire testing](https://mahlohonolosecurityservices.co.za/services/alarm-systems): Intruder alarms, fire alarm testing, 24 hour alarm response and key holding in Pretoria, Mokopane and Polokwane.
+- [Access control](https://mahlohonolosecurityservices.co.za/services/access-control): Gate and reception officers, visitor and vehicle checks, and card and keypad entry for sites in Pretoria, Mokopane and Polokwane.
+- [Event security](https://mahlohonolosecurityservices.co.za/services/event-security): Crowd management and entrance control for concerts, sport, conferences and exhibitions in Gauteng and Limpopo, from planning to the last guest.
+- [VIP and close protection](https://mahlohonolosecurityservices.co.za/services/close-protection): Trained close protection officers for you, your family or your guests, at one location or while travelling in South Africa or abroad.
+- [Dog unit](https://mahlohonolosecurityservices.co.za/services/dog-unit): Trained dogs and handlers for patrols and searches on large and remote sites in Gauteng and Limpopo.
+- [Commercial cleaning](https://mahlohonolosecurityservices.co.za/services/cleaning): Commercial cleaning for offices, shops and after events in Pretoria, Mokopane and Polokwane. Ask for a written quote.
 
 ## More
 
-- [About the company](https://mahlohonolosecurityservices.vercel.app/about)
-- [Advice and common questions](https://mahlohonolosecurityservices.vercel.app/advice)
-- [Contact and branches](https://mahlohonolosecurityservices.vercel.app/contact)
-- [Careers](https://mahlohonolosecurityservices.vercel.app/careers)
+- [About the company](https://mahlohonolosecurityservices.co.za/about)
+- [Advice and common questions](https://mahlohonolosecurityservices.co.za/advice)
+- [Contact and branches](https://mahlohonolosecurityservices.co.za/contact)
+- [Careers](https://mahlohonolosecurityservices.co.za/careers)
