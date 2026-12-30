@@ -1,11 +1,11 @@
 // Company facts used across the site. Change them here once and rebuild.
 // Moving to a custom domain: change `url`, add the domain in Vercel, redeploy.
 export const site = {
-  url: 'https://mahlohonolosecurityservices.vercel.app',
+  url: 'https://mahlohonolosecurityservices.co.za',
   name: 'Mahlohonolo Security Services',
   legalName: 'Mahlohonolo Security Services CC',
   slogan: 'Guard. Protect. Secure.',
-  email: 'mahlohonoloss@outlook.com',
+  email: 'mahlohonolosec@gmail.com',
   phones: [
     { label: '067 880 8072', tel: '+27678808072' },
     { label: '082 539 2327', tel: '+27825392327' },
