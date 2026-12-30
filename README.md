@@ -7,6 +7,7 @@ Static HTML in `public/`, served by Vercel without a build step. Every push to `
 - Service pages live in `public/services/`. Older addresses such as `/guarding` redirect there (see `vercel.json`).
 - `vercel.json` also holds the security headers. New outside scripts, frames or images must be allowed there first.
 - Forms open WhatsApp and also email the office through Web3Forms (free plan: 250 a month). `MAILKEY` in `public/site.js` is a public key tied to the office inbox.
+- Google Analytics (`G-T2PCXYX7P6`) loads only after a visitor chooses Allow. Keep enhanced measurement off in Analytics: its outbound click tracking would send WhatsApp links, which hold form details, to Google.
 - A new domain means replacing `mahlohonolosecurityservices.vercel.app` in the HTML files, `robots.txt` and `sitemap.xml`.
 
 The redesigned version from 27 December 2026 is kept on the `overhaul` branch.
