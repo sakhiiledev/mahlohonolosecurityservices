@@ -1,5 +1,5 @@
 document.documentElement.classList.add('js');
-const MAILKEY='WEB3FORMS_KEY';
+const MAILKEY='32a91e7e-b665-419c-80fd-efaa1f7778a8';
 const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.05});document.querySelectorAll('.rise').forEach(e=>io.observe(e));
 document.querySelectorAll('.mm').forEach(d=>d.addEventListener('click',e=>{if(e.target.closest('a'))d.open=false}));
 document.querySelectorAll('[data-wa]').forEach(f=>{const a=f.querySelector('a.send');const upd=()=>{let t='Hello Mahlohonolo, '+f.dataset.wa;f.querySelectorAll('[name]').forEach(i=>{if(i.value.trim())t+='\n'+i.name+': '+i.value.trim()});a.href='https://wa.me/27797817414?text='+encodeURIComponent(t)};
